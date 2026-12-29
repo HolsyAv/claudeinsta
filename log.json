@@ -5,7 +5,7 @@
   {
    "start": "2026-12-29",
    "end": "2026-12-31",
-   "status": "made, not scheduled",
+   "status": "scheduled in Metricool 2026-12-29",
    "posts": [
     {
      "id": "2026-12-29-1630",
@@ -13,7 +13,8 @@
      "white": "SMALL RISK.",
      "brand": "LONG GAME.",
      "name": null,
-     "source": null
+     "source": null,
+     "metricool_id": 492067863
     },
     {
      "id": "2026-12-30-1230",
@@ -21,7 +22,8 @@
      "white": "“GENIUS IS\n1% INSPIRATION",
      "brand": "AND 99% PERSPIRATION”",
      "name": "THOMAS EDISON",
-     "source": "Idaho Daily Statesman, 6 May 1901; repeated in Harper's Monthly, September 1932 (Quote Investigator)"
+     "source": "Idaho Daily Statesman, 6 May 1901; repeated in Harper's Monthly, September 1932 (Quote Investigator)",
+     "metricool_id": 492067889
     },
     {
      "id": "2026-12-31-0800",
@@ -29,7 +31,8 @@
      "white": "REVIEW THE YEAR.",
      "brand": "RESET YOUR MIND.",
      "name": null,
-     "source": null
+     "source": null,
+     "metricool_id": 492067917
     }
    ]
   },
