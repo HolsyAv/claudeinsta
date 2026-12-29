@@ -5,7 +5,7 @@
   {
    "start": "2027-01-01",
    "end": "2027-01-07",
-   "status": "made, not scheduled",
+   "status": "scheduled in Metricool 2026-12-29",
    "posts": [
     {
      "id": "2027-01-01-0800",
@@ -13,7 +13,8 @@
      "white": "NEW YEAR.",
      "brand": "RISK FIRST.",
      "name": null,
-     "source": null
+     "source": null,
+     "metricool_id": 492036755
     },
     {
      "id": "2027-01-04-0800",
@@ -21,7 +22,8 @@
      "white": "PLAN THE RISK.",
      "brand": "THEN THE TRADE.",
      "name": null,
-     "source": null
+     "source": null,
+     "metricool_id": 492037251
     },
     {
      "id": "2027-01-05-1230",
@@ -29,7 +31,8 @@
      "white": "“THE ONLY THING\nWE HAVE TO FEAR",
      "brand": "IS FEAR ITSELF”",
      "name": "FRANKLIN D. ROOSEVELT",
-     "source": "First Inaugural Address, 4 March 1933 (US National Archives)"
+     "source": "First Inaugural Address, 4 March 1933 (US National Archives)",
+     "metricool_id": 492037303
     },
     {
      "id": "2027-01-06-1630",
@@ -37,7 +40,8 @@
      "white": "PROTECT",
      "brand": "YOUR CAPITAL.",
      "name": null,
-     "source": null
+     "source": null,
+     "metricool_id": 492037324
     },
     {
      "id": "2027-01-07-1230",
@@ -45,7 +49,8 @@
      "white": "“LITTLE STROKES",
      "brand": "FELL GREAT OAKS”",
      "name": "BENJAMIN FRANKLIN",
-     "source": "Poor Richard's Almanack, 1758 preface (battlefields.org transcript)"
+     "source": "Poor Richard's Almanack, 1758 preface (battlefields.org transcript)",
+     "metricool_id": 492037342
     }
    ]
   }

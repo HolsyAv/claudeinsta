@@ -14,7 +14,7 @@ Five feed posts a week, one per weekday. Each Monday run covers the coming Frida
 | Thu | 12:30 | Inspirational mindset quote from a household name | "Tag a [person] who ..." |
 | Fri | 08:00 | Risk management, original line | "Save this ..." |
 
-Metricool Free allows 20 scheduled posts a month. Never exceed 20 in a calendar month: skip the last weekday(s) of longer months. January 2027 has 21 weekdays, so skip Friday 29 January.
+Metricool Free allows 20 scheduled posts a month. Post only on the first 20 weekdays of each calendar month and skip any after that. January 2027 has 21 weekdays, so skip Friday 29 January.
 
 ## Design
 - 1080x1350 JPG. Modern, premium, cinematic 3D. Near-black background.
