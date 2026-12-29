@@ -3,6 +3,37 @@
  "timezone": "Europe/London",
  "weeks": [
   {
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "status": "made, not scheduled",
+   "posts": [
+    {
+     "id": "2026-12-29-1630",
+     "object": "chessqueen",
+     "white": "SMALL RISK.",
+     "brand": "LONG GAME.",
+     "name": null,
+     "source": null
+    },
+    {
+     "id": "2026-12-30-1230",
+     "object": "lightbulb",
+     "white": "“GENIUS IS\n1% INSPIRATION",
+     "brand": "AND 99% PERSPIRATION”",
+     "name": "THOMAS EDISON",
+     "source": "Idaho Daily Statesman, 6 May 1901; repeated in Harper's Monthly, September 1932 (Quote Investigator)"
+    },
+    {
+     "id": "2026-12-31-0800",
+     "object": "hourglass",
+     "white": "REVIEW THE YEAR.",
+     "brand": "RESET YOUR MIND.",
+     "name": null,
+     "source": null
+    }
+   ]
+  },
+  {
    "start": "2027-01-01",
    "end": "2027-01-07",
    "status": "scheduled in Metricool 2026-12-29",

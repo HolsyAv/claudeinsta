@@ -196,7 +196,33 @@ def lantern(M):
     torus((0,0,1.2),.88,.022,M['steel'])
     for s in(-1,1): cyl((s*.62,0,2.12),.09,.14,M['orange'],.02,(0,math.pi/2,0))
     tube([(.68*math.cos(math.pi*i/40),0,2.12+1.0*math.sin(math.pi*i/40)) for i in range(41)],.045,M['orange'])
-OBJECTS=dict(lantern=lantern,calendar=calendar,hourglass=hourglass,shield=shield,compass=compass,axe=axe)
+def smooth(prof,k=8):
+    """Catmull-Rom through (r,z) points"""
+    P=[prof[0]]+list(prof)+[prof[-1]]; out=[]
+    for i in range(1,len(P)-2):
+        for j in range(k):
+            t=j/k; out.append(tuple(max(.001,.5*(2*P[i][c]+(P[i+1][c]-P[i-1][c])*t+(2*P[i-1][c]-5*P[i][c]+4*P[i+1][c]-P[i+2][c])*t*t+(3*P[i][c]-P[i-1][c]-3*P[i+1][c]+P[i+2][c])*t**3)) if c==0 else .5*(2*P[i][c]+(P[i+1][c]-P[i-1][c])*t+(2*P[i-1][c]-5*P[i][c]+4*P[i+1][c]-P[i+2][c])*t*t+(3*P[i][c]-P[i-1][c]-3*P[i+1][c]+P[i+2][c])*t**3) for c in(0,1)))
+    return out+[prof[-1]]
+def chessqueen(M):
+    cyl((0,0,.13),.98,.26,M['dark'],.06); torus((0,0,.2),.98,.03,M['glow']); cyl((0,0,.35),.82,.2,M['steel'],.07)
+    lathe(smooth([(.74,.44),(.66,.58),(.46,.8),(.34,1.15),(.28,1.6),(.27,2.0),(.33,2.16)]),M['mid'])
+    cyl((0,0,2.18),.52,.09,M['steel'],.035); torus((0,0,2.27),.40,.035,M['glow']); cyl((0,0,2.33),.42,.08,M['dark'],.03)
+    lathe(smooth([(.30,2.36),(.29,2.5),(.36,2.75),(.54,3.02),(.56,3.06),(.48,3.05),(.30,2.98),(.001,2.98)]),M['mid'])
+    for i in range(9):
+        a=2*math.pi*i/9; bpy.ops.mesh.primitive_uv_sphere_add(radius=.075,location=(.53*math.cos(a),.53*math.sin(a),3.1)); finish(bpy.context.object,M['orange'],0,True)
+    lathe(smooth([(.36,2.98),(.28,3.12),(.12,3.2),(.001,3.21)]),M['steel'])
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=.12,location=(0,0,3.3),segments=48,ring_count=24); finish(bpy.context.object,M['glow'],0,True)
+def lightbulb(M):
+    cyl((0,0,.11),.95,.22,M['dark'],.05); torus((0,0,.13),.95,.028,M['glow'])
+    cyl((0,0,.29),.42,.16,M['steel'],.03); cyl((0,0,.62),.36,.56,M['mid'],.03)
+    for i in range(5): torus((0,0,.44+i*.1),.37,.035,M['steel'])
+    cyl((0,0,.95),.42,.1,M['orange'],.02)
+    p=smooth([(.36,.98),(.40,1.12),(.58,1.42),(.88,1.85),(.98,2.28),(.86,2.72),(.52,3.03),(.001,3.14)],10)
+    lathe(p+[(max(.001,r-.03),z-(.03 if r<.5 and z>2 else 0)) for r,z in reversed(p)]+[p[0]],M['glass'])
+    lathe(smooth([(.17,.96),(.13,1.2),(.07,1.5),(.001,1.55)]),M['steel'])
+    for s in(-1,1): tube([(s*.05,0,1.4),(s*.16,0,1.7),(s*.36,0,2.05)],.016,M['steel'])
+    tube([(-.36+.72*i/160,.075*math.sin(i*.78),2.05+.36*math.sin(math.pi*i/160)+.075*math.cos(i*.78)) for i in range(161)],.028,M['glow'])
+OBJECTS=dict(chessqueen=chessqueen,lightbulb=lightbulb,lantern=lantern,calendar=calendar,hourglass=hourglass,shield=shield,compass=compass,axe=axe)
 
 def build(obj,layout,out,samples=96,scale=100,seed=1):
     bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; random.seed(seed)
